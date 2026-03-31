@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>About F1</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+.about-hero{
+background: linear-gradient(rgba(0,0,0,.65), rgba(0,0,0,.85)),
+url('https://images.unsplash.com/photo-1549921296-3ecf9f6c7f43');
+background-size:cover;
+background-position:center;
+padding:70px 20px;
+text-align:center;
+color:white;
+}
+
+.about-hero h1{
+font-size:40px;
+color:#ff2a2a;
+}
+
+.highlights{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:15px;
+margin-top:20px;
+}
+
+.highlight-box{
+background:rgba(255,255,255,0.08);
+padding:15px;
+border-radius:10px;
+text-align:center;
+border:1px solid rgba(255,0,0,0.3);
+transition:.3s;
+}
+
+.highlight-box:hover{
+transform:translateY(-5px);
+box-shadow:0 10px 25px rgba(255,0,0,0.35);
+}
+
+.register-card{
+text-align:center;
+border-top:4px solid #ff2a2a;
+}
+
+.register-form{
+display:flex;
+flex-direction:column;
+gap:12px;
+margin-top:20px;
+}
+
+.register-form input,
+.register-form select,
+.register-form textarea{
+padding:10px;
+border-radius:6px;
+border:none;
+outline:none;
+}
+
+.register-form textarea{
+height:80px;
+resize:none;
+}
+
+.register-form button{
+background:#ff2a2a;
+color:white;
+border:none;
+padding:12px;
+border-radius:6px;
+cursor:pointer;
+font-weight:bold;
+transition:.3s;
+}
+
+.register-form button:hover{
+background:#ff0000;
+transform:scale(1.05);
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>About Formula One</h1>
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="teams.html">Teams & Cars</a>
+<a href="drivers.html">Drivers</a>
+<a href="schedule.html">Schedule</a>
+<a href="about.html#register">Register</a>
+</nav>
+
+<section class="about-hero">
+<h1>FORMULA ONE</h1>
+<p>The Pinnacle of Motorsport Engineering</p>
+</section>
+
+<div class="container">
+
+<div class="card">
+
+<h2>What is Formula One?</h2>
+
+<p>
+Formula One is the highest class of international single-seater auto racing.
+It features the fastest regulated road-course racing cars in the world.
+</p>
+
+<ul>
+<li>🏎️ Cars exceed 350 km/h</li>
+<li>⚡ Hybrid turbo engines</li>
+<li>🌍 Worldwide Grand Prix</li>
+<li>🧠 Strategy-driven racing</li>
+</ul>
+
+<div class="highlights">
+<div class="highlight-box">Extreme Speed</div>
+<div class="highlight-box">Precision Engineering</div>
+<div class="highlight-box">Global Competition</div>
+<div class="highlight-box">Elite Drivers</div>
+</div>
+
+</div>
+
+</div>
+
+<section id="register">
+
+<div class="container">
+
+<div class="card register-card">
+
+<h2>🏁 Race Registration</h2>
+<p>Fill out the form below to participate in the upcoming Formula 1 racing event.</p>
+
+<form class="register-form">
+
+<label>Full Name</label>
+<input type="text" placeholder="Enter your full name" required>
+
+<label>Email</label>
+<input type="email" placeholder="Enter your email" required>
+
+<label>Country</label>
+<input type="text" placeholder="Enter your country" required>
+
+<label>Favorite Team</label>
+<select required>
+<option value="">Select Team</option>
+<option>Ferrari</option>
+<option>Red Bull</option>
+<option>Mercedes</option>
+<option>McLaren</option>
+<option>Aston Martin</option>
+</select>
+
+<label>Experience Level</label>
+<select>
+<option>Beginner</option>
+<option>Intermediate</option>
+<option>Professional</option>
+</select>
+
+<label>Message</label>
+<textarea placeholder="Why do you want to join the race?"></textarea>
+
+<button type="submit">Register Now</button>
+
+</form>
+
+</div>
+
+</div>
+
+</section>
+
+</body>
+</html>
